@@ -18,7 +18,7 @@ https://gcc.gnu.org/wiki/GFortranBinaries
 
 ## **Installation**
 
-$ git clone  https://github.com/stephaniedurand/SeisTomoPy_Valpha.git
+$ git clone  https://github.com/stephaniedurand/SeisTomoPy.git
 
 $ cd SeisTomoPy
 
