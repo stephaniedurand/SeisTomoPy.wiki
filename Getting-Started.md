@@ -1,0 +1,25 @@
+## **Requirements**
+
+SeisTomoPy has a number of dependencies listed below.
+* gfortran : GNU Fortran (MacPorts gcc48 4.8.5 0) 4.8.5 • Python 2.7, 3.5, 3.6
+* iPython 5.3.0
+* matplotlib 2.0.2
+* numpy 1.11.0
+* obspy 1.0.1
+* pyqt 5.6.0
+* scipy 0.17.0
+
+For installing the Python dependencies, please run :
+
+conda install -c conda-forge matplotlib numpy obspy pyqt scipy pyqtgraph basemap
+
+If there is any problem with the compilation of fortran source files, we recommand to install fortran using:
+https://gcc.gnu.org/wiki/GFortranBinaries
+
+## **Installation**
+
+$ git clone  https://github.com/stephaniedurand/SeisTomoPy_Valpha.git
+
+$ cd SeisTomoPy
+
+$ pip install -e .
