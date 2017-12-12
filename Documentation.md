@@ -1,1 +1,1 @@
-[Documentation](https://github.com/stephaniedurand/SeisTomoPy/blob/master/Doumentation/SeisTomoPy_DOC.pdf)
+![Documentation](https://github.com/stephaniedurand/SeisTomoPy/blob/master/Documentation/SeisTomoPy_DOC.pdf)
