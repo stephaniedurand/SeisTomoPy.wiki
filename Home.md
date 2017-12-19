@@ -1,4 +1,4 @@
-![SeisTomoPy](https://github.com/stephaniedurand/SeisTomoPy_Valpha/blob/master/SeisTomoPy/gui/logo.png)
+![SeisTomoPy](https://github.com/stephaniedurand/SeisTomoPy/blob/master/SeisTomoPy/gui/logo.png)
 
 What is SeisTomoPy ?
 
