@@ -41,6 +41,8 @@ Below is an example of how to get a cross section beneath Africa using both clas
 `#Running cross_section_plot`   
 `SeisTomoPy.cross_section_plot(model,para,elat,elon,slat,slon,depth,NSmax,Vmax) `   
 
+
+
 `#Running cross_section`   
 `Z, th, r = SeisTomoPy.cross_section(model,para,elat,elon,slat,slon,depth,NSmax)`   
 
