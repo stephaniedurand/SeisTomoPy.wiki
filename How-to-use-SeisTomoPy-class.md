@@ -1,6 +1,7 @@
 Go in the downloaded directory and launch iPython. The first thing to do is to import some packages, including SeisTomoPy, so that you will be able to use the various SeisTomoPy functions.
 
 `import SeisTomoPy ` 
+
 `import matplotlib.pyplot as plt  `
 
 ***
