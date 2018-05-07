@@ -25,4 +25,10 @@ $ git clone  https://github.com/stephaniedurand/SeisTomoPy.git
 
 $ cd SeisTomoPy
 
-$ pip install -e .
+$ pip install -v -e .
+
+This will install the package on your computer and it will create a directory SeisTomoPy_files in your home directory that should not be modified or removed for any reason, otherwise, the package won’t work.
+
+It is possible to uninstall SeisTomoPy from anywhere on your computer with the command
+
+$ pip uninstall SeisTomoPy
