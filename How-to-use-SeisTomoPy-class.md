@@ -1,17 +1,12 @@
-Go in the downloaded directory and lauch iPython. The first thing to do is to import some packages, including SeisTomoPy, so that you will be able to use the various SeisTomoPy functions.
+Go in the downloaded directory and launch iPython. The first thing to do is to import some packages, including SeisTomoPy, so that you will be able to use the various SeisTomoPy functions.
 
-`import imp  `  
-`import os  `  
-`import math  `  
-`import numpy as np  `  
-`import matplotlib.pyplot as plt  `  
 `import SeisTomoPy `   
 
 ***
 
 ## **Cross sections**
 
-The user can generate cross sections through Vp, Vs or ρ variations anywhere on Earth in some default tomographic models provided with the tool using SeisTomoPy.cross_section_plot. This generates directly the plot of the cross section. However, the user could also be inter- ested in getting the values of the cross section and then perform some further calculations. This can also be achieved running now SeisTomoPy.cross_section. The latter function returns as outputs the matrix containing the cross section (Z) as well as the angle (th) and radius vectors (r) that the user would need if he desires to perform further calculations with this cross section.
+The user can generate cross sections through Vp, Vs or ρ variations anywhere on Earth in some default tomographic models provided with the tool using SeisTomoPy.cross_section_plot. This generates directly the plot of the cross section. However, the user could also be interested in getting the values of the cross section and then perform some further calculations. This can also be achieved running now SeisTomoPy.cross_section. The latter function returns as outputs the matrix containing the cross section (Z) as well as the angle (th) and radius vectors (r) that the user would need if he desires to perform further calculations with this cross section.
 
 Below is an example of how to get a cross section beneath Africa using both class. Pink circles show hotspot locations, white circles denote earthquake locations and green, red and yellow circles the starting, ending and mid-point, respectively, along the profile.
 
@@ -68,7 +63,7 @@ plate boundaries.
 `# Central longitude`  
 `# default value 140 degrees`  
 `lon0 = 140`  
-`# Maximal velocity perturbations for the colorbar`  
+`# Maximal velocity perturbations for the color bar`  
 `Vmax = 2`  
 
 `# Running tomomap_plot`  
@@ -81,7 +76,7 @@ plate boundaries.
 `# Running tomomap`  
 `Z, lat, lon = SeisTomoPy.tomomap(model,para,depth,NSmax)`  
 
-You can also change NSmax to a value below 60, you will then obtain a ltered image
+You can also change NSmax to a value below 60, you will then obtain a filtered image
 of the model.
 
 `# Filtering the model`  
@@ -158,7 +153,7 @@ models chosen from the included ones by default in SeisTomoPy, while the second 
 Below is an example of the correlation between SEISGLOB2 and S40RTS computed at 520 km depth, for parameter Vs and up to spherical harmonic degree 40 and then how to get the correlation for any model not included in SeisTomoPy.
 
 `print('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!')`  
-`print('Example of correlation computed betwenn the default tomographic models')`  
+`print('Example of correlation computed between the default tomographic models')`  
 `print('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!')`  
 `# Setting parameters`  
 `# Models to be used for computing the correlation`    
@@ -237,8 +232,8 @@ Below is an example of the correlation between SEISGLOB2 and S40RTS computed at 
 
 ## **Paths**
 
-The user may want to check which seismic structures of the mantle are sampled by seismics waves. To do so he can use SeisTomoPy.path_plot and SeisTomoPy.path_plot_fromfile to display seismic wave paths on top of cross sections made in the desired tomographic model coming from either one of the default ones included in SeisTomoPy or that the user provides.
-Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic phases S, ScS, PKP, PKiKP and Sdi. If it happens that the seismic phase does not exist for the distance range between the eartquake and the station, then it will simply be ignored.
+The user may want to check which seismic structures of the mantle are sampled by seismic waves. To do so he can use SeisTomoPy.path_plot and SeisTomoPy.path_plot_fromfile to display seismic wave paths on top of cross sections made in the desired tomographic model coming from either one of the default ones included in SeisTomoPy or that the user provides.
+Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic phases S, ScS, PKP, PKiKP and Sdiff. If it happens that the seismic phase does not exist for the distance range between the earthquake and the station, then it will simply be ignored.
 
 `print('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!')`  
 `print('Two examples of path plots using the default tomographic models')`  
@@ -248,15 +243,15 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 `model = 'SEISGLOB2'`  
 `# Parameter to be plotted`  
 `para = 'VS'`  
-`# Latitutde of the starting point of the cross section`  
+`# Latitude of the starting point of the cross section`  
 `elat = -60`  
 `# Longitude of the starting point of the cross section`  
 `elon = -49`  
-`# Latitutde of the ending point of the cross section`  
+`# Latitude of the ending point of the cross section`  
 `slat = 60`  
 `# Longitude of the ending point of the cross section`  
 `slon = 119`  
-`# Maximal velocity perturbations for the colorbar`  
+`# Maximal velocity perturbations for the color bar`  
 `Vmax = 2`  
 `# Liste of seismic phases`  
 `phlist = 'S'`  
@@ -265,7 +260,7 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 `STA = np.loadtxt('SeisTomoPy_notebook/files/station.xy')`  
 `# Running path_plot`  
 `SeisTomoPy.path_plot(model,para,Vmax,elat,elon,slat,slon,EVT,STA,phlist)`  
-`# Liste of seismic phases`  
+`# List of seismic phases`  
 `phlist = 'S ScS PKP PKiKP Sdiff'`  
 `# Running path_plot`   
 `SeisTomoPy.path_plot(model,para,Vmax,elat,elon,slat,slon,EVT,STA,phlist)`  
@@ -274,11 +269,11 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 `print(' An example of path plot using a model file ')`   
 `print('!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!')`   
 `# Setting new parameters`  
-`# Latitutde of the starting point of the cross section`  
+`# Latitude of the starting point of the cross section`  
 `elat = -60`  
 `# Longitude of the starting point of the cross section`  
 `elon = -49`   
-`# Latitutde of the ending point of the cross section`  
+`# Latitude of the ending point of the cross section`  
 `slat = 60`
 `# Longitude of the ending point of the cross section`
 `slon = 130`   
@@ -307,7 +302,7 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 
 ## **Travel times**
 
-Finally, the user can compute the travel time delays with respect to a reference model through a given tomographic model, t2D TomoPy, for any given seismic phases and for any combinations of source and receiver provided by the user using SeisTomoPy.get_travel_time. We provide an example of delays computed in model SEISGLOB2 for S and ScS seismic phases in the same region.
+Finally, the user can compute the travel time delays with respect to a reference model through a given tomographic model, dt2D_TomoPy, for any given seismic phases and for any combinations of source and receiver provided by the user using SeisTomoPy.get_travel_time. We provide an example of delays computed in model SEISGLOB2 for S and ScS seismic phases in the same region.
 
 `# Setting parameters`  
 `# Model to be plotted`  
