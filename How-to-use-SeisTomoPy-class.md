@@ -4,6 +4,8 @@ Go in the downloaded directory and launch iPython. The first thing to do is to i
 
 `import matplotlib.pyplot as plt  `
 
+`import numpy as np`
+
 ***
 
 ## **Cross sections**
