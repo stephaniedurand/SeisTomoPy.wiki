@@ -13,7 +13,7 @@ For installing the Python dependencies, please run :
 
 conda install -c conda-forge matplotlib numpy obspy pyqt scipy pyqtgraph basemap
 
-If there is any problem with the compilation of fortran source files, we recommand to install fortran using:
+If there is any problem with the compilation of fortran source files, we recommend to install fortran using:
 https://gcc.gnu.org/wiki/GFortranBinaries
 
 ## **Installation**
