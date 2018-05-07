@@ -1,5 +1,8 @@
 ## **Requirements**
 
+SeisTomoPy is a Python software that can run on any version of Python from 2.6 to 3.6. However, we highly recommend to install Python 3.6, since Python 2.7 will be maintained until 1rst January 2020 only. You can download anaconda using this link: 
+https://www.anaconda.com/download/#macos
+
 SeisTomoPy has a number of dependencies listed below.
 * gfortran : GNU Fortran (MacPorts gcc48 4.8.5 0) 4.8.5 • Python 2.7, 3.5, 3.6
 * iPython 5.3.0
