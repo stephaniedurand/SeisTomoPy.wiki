@@ -326,12 +326,12 @@ Finally, the user can compute the travel time delays with respect to a reference
 `degmin = 40`  
 `degmax = 73`  
 `# Running TimePy routinely`  
-`for k in range(len(STA)):`  
-`       # List of seismic phases`  
-`       List = ['S']`  
-`       tt2D[k], dtt2D[k], ttREF[k], phase_name = SeisTomoPy.get_travel_time(model,elat,elon,edepth,STA[k,0],STA[k,1],List)`  
-`       file_str = str(k) + ' ' + 'S ' + str(tt2D[k]) + ' ' + str(tt2D[k]+ttREF[k]) + ' ' + str(dtt2D[k]) + '\n'`  
-`       print(file_str)`  
+`for k in range(len(STA)):z
+       `# List of seismic phases`  
+       `List = ['S']`  
+       `tt2D[k], dtt2D[k], ttREF[k], phase_name = SeisTomoPy.get_travel_time(model,elat,elon,edepth,STA[k,0],STA[k,1],List)`  
+       `file_str = str(k) + ' ' + 'S ' + str(tt2D[k]) + ' ' + str(tt2D[k]+ttREF[k]) + ' ' + str(dtt2D[k]) + '\n'`  
+       `print(file_str)`  
 `plt.plot(dist,tt2D,marker="d",linewidth=1.0,color="blue", ls='--',label = 'S')`  
 
 `for k in range(len(STA)):`  
