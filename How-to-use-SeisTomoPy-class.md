@@ -22,11 +22,11 @@ Below is an example of how to get a cross section beneath Africa using both clas
 `#Parameter to be plotted`  
 `#Choose between: VS, VP, RHO`  
 `para = 'VS'`    
-`#Latitutde of the starting point of the cross section`  
+`#Latitude of the starting point of the cross section`  
 `elat = -60`  
 `#Longitude of the starting point of the cross section`  
 `elon = -49`  
-`#Latitutde of the ending point of the cross section`  
+`#Latitude of the ending point of the cross section`  
 `slat = 60`  
 `#Longitude of the ending point of the cross section`  
 `slon = 119`  
@@ -257,7 +257,7 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 `slon = 119`  
 `# Maximal velocity perturbations for the color bar`  
 `Vmax = 2`  
-`# Liste of seismic phases`  
+`# List of seismic phases`  
 `phlist = 'S'`  
 `# Position of stations and event`  
 `EVT = np.loadtxt('SeisTomoPy_notebook/files/event.xy')`  
@@ -296,7 +296,7 @@ Below is an example with tomographic model SEISGLOB2, parameter Vs and seismic p
 `r_step = 50`  
 `# Radius vector`  
 `r = np.arange(r_min, r_max+r_step, r_step)`  
-`# Liste of seismic phases`  
+`# List of seismic phases`  
 `phlist = 'Pdiff'`  
 `# Running path_plot_from_file`  
 `filename = 'SeisTomoPy_notebook/files/input_file_path.xyz'`  
@@ -311,7 +311,7 @@ Finally, the user can compute the travel time delays with respect to a reference
 `# Setting parameters`  
 `# Model to be plotted`  
 `model = 'SEISGLOB2'`  
-`# Latitutde of the event`  
+`# Latitude of the event`  
 `elat = -21`  
 `# Longitude of the event`  
 `elon = -179`  
