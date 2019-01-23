@@ -72,6 +72,7 @@ DEPTH correspond the depth at which the spectrum has been computed.
 You can also save some useful output files by clicking on SAVE OUTPUT. A folder entitled output_spectre_DEPTH will appear at the desire location. It contains as many files as the number of tomographic models used:
 *  spectre_MODEL_PARA_DEPTH.out: file containing all the values of the spectrum. There are 2 columns: harmonic degree, spectrum.
 
+![Spectrum](https://github.com/stephaniedurand/SeisTomoPy_V3/blob/master/Documentation/SeisTomoPy_notebook/figures/specpy.png)
 [Spectrum](https://github.com/stephaniedurand/SeisTomoPy_V3/blob/master/Documentation/SeisTomoPy_notebook/figures/specpy.png)
 
 ***
