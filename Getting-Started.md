@@ -7,7 +7,9 @@ https://www.anaconda.com/download/#macos
 Please check that at the end of the installation of anaconda there is a ~/.bash_profile file that looks like:
 
 `# added by Anaconda3 2018.12 installer`
+
 `# >>> conda init >>>`
+
 `# !! Contents within this block are managed by ’conda init’ !!`
 
 `__conda_setup="$(CONDA_REPORT_ERRORS=false ’/Users/YOURNAME/anaconda3/bin/conda’`
